@@ -12,7 +12,7 @@ jobs:
         version-folder: ["1.12.2", "1.16.x", "1.18.x", "1.19.x"]
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Zip version ${{ matrix.version-folder }}
         run: |
@@ -22,7 +22,7 @@ jobs:
           zip -r "${safe_name}.zip" "projects/$version"
 
       - name: Upload artifact for version ${{ matrix.version-folder }}
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: VMTranslationPack-${{ matrix.version-folder }}
           path: ${{ env.SAFE_NAME }}.zip

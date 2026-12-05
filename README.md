@@ -1,5 +1,5 @@
 <div align="center"> 
-   <img height="100px" width="100px" alt="logo" src="https://vmct-cn.top/imgs/logo/logo_256.png"/> 
+   <img height="100px" width="100px" alt="logo" src="https://www.vmct.top/imgs/logo/logo_256.png"/> 
    <h1>VM汉化组模组资源包</h1>
 
 <a href="https://modrinth.com/resourcepack/vmct">
@@ -23,7 +23,7 @@
 - [x] 支持版本
   - 1.12.2（53个模组）
   - 1.16.x（52个模组）
-  - 1.18.x（155个模组）
+  - 1.18.x（154个模组）
   - 1.19.x 及以上（214个模组）
 
 模组同步截至2026年2月，不包含截至时未发布汉化的整合包，如Prodigium Reforged、永恒的MC2、Craftoria、Submerged 2等。
